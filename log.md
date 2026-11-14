@@ -1,0 +1,28 @@
+# Change log
+
+Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action | title or file | note`
+
+2026-11-14 | project created | AGENTS.md, build.py, style.css | Initial structure and rules
+2026-11-14 | added | Sunshine Through the Rain (2026) | Watching. Director unconfirmed
+2026-11-14 | added | Doctor X (2026) | Watching. Owner also finished the Japanese original
+2026-11-14 | added | Final Table (2026) | Watching
+2026-11-14 | added | Between Steps (2026) | Finished. Owner rating 8/10
+2026-11-14 | rules updated | AGENTS.md, build.py | Added started/finished dates, upcoming and dropped status, Mongolian review rule, missing-information protocol, source rules
+2026-11-14 | design updated | style.css, build.py | Notebook-paper theme and generated illustrated covers
+2026-11-14 | added | Tantara (2026) | Upcoming, premieres 2026-12-11
+2026-11-14 | added | Portraits of Delusion (2026) | Upcoming, date unconfirmed
+2026-11-14 | added | All of Us Are Dead Season 2 (2027) | Upcoming, date unconfirmed
+2026-11-14 | added | Chasing Jade (2026) | Upcoming, planned late 2026
+2026-11-14 | added | Your Ground (2026) | Upcoming, premieres 2026-12-11
+2026-11-14 | removed | Chasing Jade (2026) | Owner does not watch Chinese historical dramas
+2026-11-14 | added | Gift (2026) | Upcoming, premieres 2026-12-05 on tvN
+2026-11-14 | updated | Your Ground (2026) | Added cast Han Hyo-joo and Gong Myung
+2026-11-14 | feature | source_url | Added 'More info' link instead of poster images
+2026-11-14 | covers | 9 titles | Owner-supplied poster images placed in assets/covers/ (resized)
+2026-11-14 | added | Our Beloved Summer (2021) | Finished. Mongolian review and English translation from the owner's words; rating and dates still to ask
+2026-11-14 | rules updated | AGENTS.md, build.py | Reviews now come in Mongolian plus English
+2026-11-14 | updated | Our Beloved Summer (2021) | Owner rating 9/10, watched in 2022, cover added
+2026-11-14 | feature | partial dates | started/finished may be YYYY or YYYY-MM
+2026-11-14 | updated | Sunshine Through the Rain, Doctor X, Final Table | Owner has watched each since its premiere, so start dates set to premiere dates (2026-11-06, 2026-10-09, 2026-10-24)
+2026-11-14 | updated | Between Steps (2026) | Watched from premiere to finale: 2026-10-05 to 2026-11-10
+2026-11-14 | rules updated | AGENTS.md | Added cover image workflow, housekeeping and owner conventions; added .gitignore and README update

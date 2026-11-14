@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drama &amp; Movie Log</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="sheet">
+<header class="site-header">
+<p class="kicker">my watch notebook</p>
+<h1>Drama &amp; Movie Log</h1>
+<p class="lede">K-dramas, C-dramas and movies I am watching, have finished, or am waiting for, with my own dates, ratings and notes.</p>
+<div class="stats" id="stats"></div>
+</header>
+<main>
+<section class="controls" aria-label="Filters">
+<input id="q" type="search" placeholder="Search title, cast, genre..." aria-label="Search">
+<div class="filter-row"><span>Type</span><button class="filter" data-group="type" data-value="K-drama">K-drama</button><button class="filter" data-group="type" data-value="C-drama">C-drama</button><button class="filter" data-group="type" data-value="J-drama">J-drama</button><button class="filter" data-group="type" data-value="Movie">Movie</button></div>
+<div class="filter-row"><span>Status</span><button class="filter" data-group="status" data-value="watching">Watching</button><button class="filter" data-group="status" data-value="finished">Finished</button><button class="filter" data-group="status" data-value="planned">Plan to watch</button><button class="filter" data-group="status" data-value="upcoming">Upcoming</button><button class="filter" data-group="status" data-value="dropped">Dropped</button></div>
+<div class="filter-row"><span>Sort</span>
+<select id="sort" aria-label="Sort order">
+<option value="year">Newest year</option>
+<option value="rating">Highest rating</option>
+<option value="title">Title A-Z</option>
+<option value="premiere">Soonest premiere</option>
+</select></div>
+</section>
+<section id="grid" aria-live="polite"></section>
+<p id="empty" class="empty" hidden>No titles match these filters.</p>
+</main>
+<footer class="site-footer">
+<p>Personal watch log. Ratings and reviews are my own. Cast and episode details come from public sources and may contain mistakes. Covers are original illustrations unless a poster image is shown; posters belong to their respective owners.</p>
+</footer>
+</div>
+<script>
+const SHOWS = [{"slug": "all-of-us-are-dead-s2-2027", "title": "All of Us Are Dead Season 2", "original_title": "", "type": "K-drama", "year": "2027", "status": "upcoming", "rating": null, "genres": ["Zombie", "Thriller"], "cast": [], "tags": ["hype", "sequel", "zombie outbreak"], "date_text": "Premieres 2027 (date to be announced)", "premiere_sort": "2027-12-31", "cover": "<img class=\"cover-img\" src=\"assets/covers/all-of-us-are-dead-s2-2027.jpg\" alt=\"Cover of All of Us Are Dead Season 2\" loading=\"lazy\">"}, {"slug": "between-steps-2026", "title": "Between Steps", "original_title": "연애박사 (Love Doctor)", "type": "K-drama", "year": "2026", "status": "finished", "rating": 8.0, "genres": ["Romance", "Drama", "Campus"], "cast": ["Choo Young-woo", "Kim So-hyun", "Kim Min-seok", "Park Hyuk-kwon", "Seo Jeong-yeon", "Shim Hye-jin"], "tags": ["healing romance", "robotics lab", "university"], "date_text": "Started 2026-10-05 / Finished 2026-11-10", "premiere_sort": "2026-12-31", "cover": "<img class=\"cover-img\" src=\"assets/covers/between-steps-2026.jpg\" alt=\"Cover of Between Steps\" loading=\"lazy\">"}, {"slug": "doctor-x-2026", "title": "Doctor X", "original_title": "닥터X: 하얀 마피아의 시대 (Doctor X: Mafia in White)", "type": "K-drama", "year": "2026", "status": "watching", "rating": null, "genres": ["Medical", "Noir", "Thriller"], "cast": ["Kim Ji-won", "Lee Jung-eun", "Son Hyun-joo", "Kim Woo-seok"], "tags": ["remake", "hospital corruption", "genius surgeon"], "date_text": "Started 2026-10-09", "premiere_sort": "2026-12-31", "cover": "<img class=\"cover-img\" src=\"assets/covers/doctor-x-2026.jpg\" alt=\"Cover of Doctor X\" loading=\"lazy\">"}, {"slug": "final-table-2026", "title": "Final Table", "original_title": "파이널 테이블", "type": "K-drama", "year": "2026", "status": "watching", "rating": null, "genres": ["Food", "Romance", "Drama"], "cast": ["Ahn Hyo-seop", "Hong Hwa-yeon", "Chang Ryul", "Jung Eugene"], "tags": ["cooking competition", "chefs", "survival show"], "date_text": "Started 2026-10-24", "premiere_sort": "2026-12-31", "cover": "<img class=\"cover-img\" src=\"assets/covers/final-table-2026.jpg\" alt=\"Cover of Final Table\" loading=\"lazy\">"}, {"slug": "gift-2026", "title": "Gift", "original_title": "기프트", "type": "K-drama", "year": "2026", "status": "upcoming", "rating": null, "genres": ["Sports", "Fantasy", "Drama"], "cast": ["Kim Woo-bin", "Seo Eun-soo"], "tags": ["hype", "baseball", "webtoon adaptation"], "date_text": "Premieres 2026-12-05", "premiere_sort": "2026-12-05", "cover": "<img class=\"cover-img\" src=\"assets/covers/gift-2026.jpg\" alt=\"Cover of Gift\" loading=\"lazy\">"}, {"slug": "our-beloved-summer-2021", "title": "Our Beloved Summer", "original_title": "그 해 우리는 (That Year We)", "type": "K-drama", "year": "2021", "status": "finished", "rating": 9.0, "genres": ["Romance", "Comedy", "Drama"], "cast": ["Choi Woo-shik", "Kim Da-mi", "Kim Sung-cheol", "Roh Jeong-eui", "Ahn Dong-gu", "Jeon Hye-won", "Park Jin-joo"], "tags": ["second chance", "exes", "reunion", "art"], "date_text": "Watched 2022", "premiere_sort": "2021-12-31", "cover": "<img class=\"cover-img\" src=\"assets/covers/our-beloved-summer-2021.jpg\" alt=\"Cover of Our Beloved Summer\" loading=\"lazy\">"}, {"slug": "portraits-of-delusion-2026", "title": "Portraits of Delusion", "original_title": "", "type": "K-drama", "year": "2026", "status": "upcoming", "rating": null, "genres": ["Historical", "Mystery", "Fantasy"], "cast": [], "tags": ["hype", "historical mystery"], "date_text": "Premieres December 2026 (date to be confirmed)", "premiere_sort": "2026-12-31", "cover": "<img class=\"cover-img\" src=\"assets/covers/portraits-of-delusion-2026.jpg\" alt=\"Cover of Portraits of Delusion\" loading=\"lazy\">"}, {"slug": "sunshine-through-the-rain-2026", "title": "Sunshine Through the Rain", "original_title": "今天是太阳雨", "type": "C-drama", "year": "2026", "status": "watching", "rating": null, "genres": ["Romance", "Youth", "Campus"], "cast": ["Yang Chaoyue", "Winwin (Dong Sicheng)", "Ding Jiali", "Tian Xiaojie", "Sun Ning", "Liu Jiaxi", "Sun Yushu"], "tags": ["school rivals", "coming of age", "slow burn"], "date_text": "Started 2026-11-06", "premiere_sort": "2026-12-31", "cover": "<img class=\"cover-img\" src=\"assets/covers/sunshine-through-the-rain-2026.jpg\" alt=\"Cover of Sunshine Through the Rain\" loading=\"lazy\">"}, {"slug": "tantara-2026", "title": "Tantara", "original_title": "천천히 강렬하게 (\"Slowly and Intensely\")", "type": "K-drama", "year": "2026", "status": "upcoming", "rating": null, "genres": ["Period"], "cast": ["Song Hye-kyo", "Gong Yoo"], "tags": ["hype", "first pairing", "Noh Hee-kyung"], "date_text": "Premieres 2026-12-11", "premiere_sort": "2026-12-11", "cover": "<img class=\"cover-img\" src=\"assets/covers/tantara-2026.jpg\" alt=\"Cover of Tantara\" loading=\"lazy\">"}, {"slug": "your-ground-2026", "title": "Your Ground", "original_title": "", "type": "K-drama", "year": "2026", "status": "upcoming", "rating": null, "genres": ["Sports", "Drama"], "cast": ["Han Hyo-joo", "Gong Myung"], "tags": ["hype", "baseball", "MBC Friday-Saturday"], "date_text": "Premieres 2026-12-11", "premiere_sort": "2026-12-11", "cover": "<img class=\"cover-img\" src=\"assets/covers/your-ground-2026.jpg\" alt=\"Cover of Your Ground\" loading=\"lazy\">"}];
+const STATUS_LABEL = {"watching": "Watching", "finished": "Finished", "planned": "Plan to watch", "upcoming": "Upcoming", "dropped": "Dropped"};
+const ORDER = ["watching", "upcoming", "finished", "planned", "dropped"];
+const GROUP_TITLE = {
+  watching: "Watching now", upcoming: "Coming soon", finished: "Finished",
+  planned: "Plan to watch", dropped: "Dropped"
+};
+const state = { type: null, status: null, q: "", sort: "year" };
+const grid = document.getElementById("grid");
+const empty = document.getElementById("empty");
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function card(s, i) {
+  const score = s.rating === null ? "" : `<span class="score">${s.rating}/10</span>`;
+  const when = s.date_text ? `<p class="when">${esc(s.date_text)}</p>` : "";
+  return `<a class="card tilt${i % 3}" href="shows/${esc(s.slug)}.html">
+    <div class="cover">${s.cover}</div>
+    <div class="card-body">
+      <p class="kicker">${esc(s.type)} &middot; ${esc(s.year)}</p>
+      <h3>${esc(s.title)}</h3>
+      <p class="meta">${esc(s.genres.slice(0, 3).join(" / "))}</p>
+      <p class="status-line"><span class="badge s-${esc(s.status)}">${esc(STATUS_LABEL[s.status])}</span>${score}</p>
+      ${when}
+    </div></a>`;
+}
+const SORTS = {
+  year: (a, b) => b.year - a.year || a.title.localeCompare(b.title),
+  rating: (a, b) => (b.rating ?? -1) - (a.rating ?? -1) || a.title.localeCompare(b.title),
+  title: (a, b) => a.title.localeCompare(b.title),
+  premiere: (a, b) => a.premiere_sort.localeCompare(b.premiere_sort)
+};
+function render() {
+  const q = state.q.trim().toLowerCase();
+  const list = SHOWS.filter(s =>
+    (!state.type || s.type === state.type) &&
+    (!state.status || s.status === state.status) &&
+    (!q || [s.title, s.original_title, ...s.cast, ...s.genres, ...s.tags].join(" ").toLowerCase().includes(q)));
+  let html = "";
+  ORDER.forEach(st => {
+    const items = list.filter(s => s.status === st).sort(SORTS[state.sort]);
+    if (!items.length) return;
+    html += `<h2 class="group">${GROUP_TITLE[st]} <small>${items.length}</small></h2>` +
+            `<div class="grid">${items.map(card).join("")}</div>`;
+  });
+  grid.innerHTML = html;
+  empty.hidden = list.length > 0;
+}
+function renderStats() {
+  const rated = SHOWS.filter(s => s.rating !== null);
+  const avg = rated.length ? (rated.reduce((t, s) => t + s.rating, 0) / rated.length).toFixed(1) : "-";
+  const n = k => SHOWS.filter(s => s.status === k).length;
+  document.getElementById("stats").innerHTML =
+    `<div><b>${SHOWS.length}</b><span>Titles</span></div>` +
+    `<div><b>${n("watching")}</b><span>Watching</span></div>` +
+    `<div><b>${n("finished")}</b><span>Finished</span></div>` +
+    `<div><b>${n("upcoming")}</b><span>Coming soon</span></div>` +
+    `<div><b>${avg}</b><span>Avg rating</span></div>`;
+}
+document.querySelectorAll(".filter").forEach(btn => btn.addEventListener("click", () => {
+  const g = btn.dataset.group, v = btn.dataset.value;
+  state[g] = state[g] === v ? null : v;
+  document.querySelectorAll(`.filter[data-group="${g}"]`).forEach(b => b.classList.toggle("on", b.dataset.value === state[g]));
+  render();
+}));
+document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; render(); });
+document.getElementById("sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
+renderStats();
+render();
+</script>
+</body>
+</html>
