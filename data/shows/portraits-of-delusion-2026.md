@@ -10,6 +10,7 @@ premiere: December 2026 (date to be confirmed)
 rating:
 motif: stars
 genres: Historical, Mystery, Fantasy
+source_url: https://asianwiki.com/Portraits_of_Delusion
 cast:
 director: Unconfirmed
 needs_check: cast, director, genres, premiere

@@ -9,7 +9,6 @@ status: upcoming
 premiere: 2027 (date to be announced)
 rating:
 motif: flame
-source_url: https://www.whats-on-netflix.com/news/k-dramas/most-anticipated-2027-netflix-k-dramas-all-of-us-are-dead-the-dealer/
 genres: Zombie, Thriller
 cast:
 director: Unconfirmed

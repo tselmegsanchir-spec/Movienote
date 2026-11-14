@@ -12,7 +12,6 @@ started: 2026-11-06
 finished:
 rating:
 motif: rain
-source_url: https://wiki.d-addicts.com/Sunshine_Through_The_Rain
 genres: Romance, Youth, Campus
 cast: Yang Chaoyue, Winwin (Dong Sicheng), Ding Jiali, Tian Xiaojie, Sun Ning, Liu Jiaxi, Sun Yushu
 director: Unconfirmed

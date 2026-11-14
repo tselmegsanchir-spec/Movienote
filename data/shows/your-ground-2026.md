@@ -10,6 +10,7 @@ premiere: 2026-12-11
 rating:
 motif: stars
 genres: Sports, Drama
+source_url: https://mydramalist.com/796052-your-ground
 cast: Han Hyo-joo, Gong Myung
 director: Unconfirmed
 needs_check: genres, director, episodes, platform
