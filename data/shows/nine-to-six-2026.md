@@ -8,7 +8,7 @@ network: SBS
 platform: Prime Video (international), Netflix (Korea)
 episodes: 12
 status: watching
-started:
+started: 2026-11-25
 finished:
 rating:
 motif: gear
@@ -24,7 +24,7 @@ Kang Yi-ji is a levelheaded, highly capable deputy manager on a company's legal 
 
 ## My notes
 - Currently watching. It premiered on SBS on 25 November 2026 and airs on Wednesdays and Thursdays, 12 episodes.
-- Start date to be confirmed.
+- Watching since it started airing, so started is the premiere date.
 
 ## Source notes
 - Cast, schedule and plot basics from SBS News, Soompi and AsianWiki. Streaming platform differs by region.

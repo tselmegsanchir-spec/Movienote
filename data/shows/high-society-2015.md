@@ -8,9 +8,9 @@ network: SBS
 platform: Unconfirmed
 episodes: 16
 status: finished
-started:
-finished:
-rating:
+started: 2026-11-20
+finished: 2026-11-25
+rating: 6.5
 motif: stars
 source_url: https://mydramalist.com/13848-high-society
 genres: Romance, Melodrama, Business
@@ -24,7 +24,8 @@ A young woman from a wealthy family is pushed by her parents toward an arranged 
 
 ## My notes
 - Aired on SBS from 8 June to 28 July 2015, 16 episodes.
-- I watched it before and rewatched it recently, finishing the rewatch in November 2026 (exact dates to be confirmed).
+- A rewatch: started on 20 November 2026 and finished on 25 November 2026.
+- No written review (the owner chose not to write one).
 
 ## Source notes
 - Cast, network, episode count and air dates from MyDramaList and Wikipedia. Director from Wikipedia.

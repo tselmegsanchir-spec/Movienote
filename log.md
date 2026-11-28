@@ -31,3 +31,4 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 - build.py: date order check now compares only the precision both dates share (2026-11 vs 2026-11-06).
 
 - 2026-11-28: Added High Society (2015, finished rewatch, dates/rating/review pending) and Nine to Six (2026, watching, start date pending) with owner-supplied covers.
+- 2026-11-28: High Society dates (2026-11-20 to 2026-11-25) and rating 6.5 added, no review by owner choice; Nine to Six started 2026-11-25 (premiere).
