@@ -29,3 +29,5 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 
 - 2026-11-28: Sunshine Through the Rain marked finished (2026-11), rating 9, Mongolian review and English translation added. Exact finish date still to confirm.
 - build.py: date order check now compares only the precision both dates share (2026-11 vs 2026-11-06).
+
+- 2026-11-28: Added High Society (2015, finished rewatch, dates/rating/review pending) and Nine to Six (2026, watching, start date pending) with owner-supplied covers.
