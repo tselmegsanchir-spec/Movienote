@@ -1,0 +1,5 @@
+_to_delete/
+cleanup_move_extra_files.bat
+Claude outputs/
+__pycache__/
+*.zip

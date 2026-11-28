@@ -71,7 +71,7 @@ def parse_entry(path):
     for key in ("started", "finished"):
         if meta.get(key) and not PARTIAL.match(meta[key]):
             raise ValueError(f"{path.name}: {key} must look like 2026-11-14, 2026-11 or 2026")
-    if meta.get("started") and meta.get("finished") and meta["finished"] < meta["started"]:
+    if meta.get("started") and meta.get("finished") and meta["finished"] < meta["started"][:len(meta["finished"])]:
         raise ValueError(f"{path.name}: finished is earlier than started")
     if meta.get("rating"):
         rating = float(meta["rating"])

@@ -26,3 +26,6 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 2026-11-14 | updated | Sunshine Through the Rain, Doctor X, Final Table | Owner has watched each since its premiere, so start dates set to premiere dates (2026-11-06, 2026-10-09, 2026-10-24)
 2026-11-14 | updated | Between Steps (2026) | Watched from premiere to finale: 2026-10-05 to 2026-11-10
 2026-11-14 | rules updated | AGENTS.md | Added cover image workflow, housekeeping and owner conventions; added .gitignore and README update
+
+- 2026-11-28: Sunshine Through the Rain marked finished (2026-11), rating 9, Mongolian review and English translation added. Exact finish date still to confirm.
+- build.py: date order check now compares only the precision both dates share (2026-11 vs 2026-11-06).
