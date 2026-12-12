@@ -25,6 +25,7 @@ A Korean remake of the Japanese medical drama Doctor-X. Kim Ji-won plays Gye Su-
 
 ## My notes
 - Currently watching. It premiered on 9 October 2026 and airs on Fridays and Saturdays.
+- One episode left to watch (the finale) as of 12 December 2026.
 - I have already finished the Japanese original, so this is a chance to compare the two versions.
 
 ## Source notes
