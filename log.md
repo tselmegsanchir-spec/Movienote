@@ -36,3 +36,4 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 - 2026-12-12: Your Ground premiere corrected to 2026-12-25 (MBC announcement); Gift is now watching; Tantara and All of Us Are Dead S2 removed (owner will not watch them).
 - 2026-12-12: Final Table finished 2026-12 (owner: last week); Doctor X note: finale still unwatched.
 - 2026-12-12: Gift started 2026-12-05 (since premiere).
+- 2026-12-12: Added Good Partner 2 (watching, started 2026-12-12); no cover yet.
