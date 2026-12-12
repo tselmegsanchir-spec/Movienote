@@ -33,3 +33,4 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 - 2026-11-28: Added High Society (2015, finished rewatch, dates/rating/review pending) and Nine to Six (2026, watching, start date pending) with owner-supplied covers.
 - 2026-11-28: High Society dates (2026-11-20 to 2026-11-25) and rating 6.5 added, no review by owner choice; Nine to Six started 2026-11-25 (premiere).
 - 2026-12-12: Refreshed Gift, Tantara, Your Ground (premiere corrected to 2026-11-20), Portraits of Delusion (now 2027-01-06, renamed to -2027), All of Us Are Dead S2; added Long Vacation and Solo Leveling to Coming soon; Final Table finished, rating 6.5, Mongolian review + English.
+- 2026-12-12: Your Ground premiere corrected to 2026-12-25 (MBC announcement); Gift is now watching; Tantara and All of Us Are Dead S2 removed (owner will not watch them).
