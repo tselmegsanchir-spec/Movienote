@@ -28,6 +28,7 @@ The second season of the divorce-law drama. Star divorce lawyer Cha Eun-kyung (J
 - Currently watching. I started on 12 December 2026, about three weeks after the premiere.
 - It premiered on SBS on 20 November 2026 and airs on Fridays and Saturdays at 9:50 pm KST. The first episode reached 8.4% nationwide.
 - In this season Nam Ji-hyun, the partner from season 1, is replaced by Kim Hye-yoon.
+- My impression so far: very interesting, around 8/10 for now (a final rating only when I finish). I like how smoothly they handled replacing the lead's earlier partner and connecting the new one to the story.
 
 ## Source notes
 - Cast and ratings from The Korea Times and Star News Korea; director from AsianWiki. The 16-episode count comes from a single wiki listing and is unconfirmed.

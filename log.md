@@ -37,3 +37,4 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 - 2026-12-12: Final Table finished 2026-12 (owner: last week); Doctor X note: finale still unwatched.
 - 2026-12-12: Gift started 2026-12-05 (since premiere).
 - 2026-12-12: Added Good Partner 2 (watching, started 2026-12-12); no cover yet.
+- 2026-12-12: Good Partner 2 note added (impression so far, partner replacement).
