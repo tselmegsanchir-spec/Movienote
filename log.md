@@ -38,3 +38,4 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 - 2026-12-12: Gift started 2026-12-05 (since premiere).
 - 2026-12-12: Added Good Partner 2 (watching, started 2026-12-12); no cover yet.
 - 2026-12-12: Good Partner 2 note added (impression so far, partner replacement).
+- 2026-12-12: Added owner-supplied cover for Good Partner 2.
