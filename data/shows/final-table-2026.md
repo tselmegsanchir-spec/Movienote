@@ -7,10 +7,10 @@ country: South Korea
 network: JTBC
 platform: Prime Video
 episodes: 12
-status: watching
+status: finished
 started: 2026-10-24
 finished:
-rating:
+rating: 6.5
 motif: food
 source_url: https://mydramalist.com/798626-the-final-table
 genres: Food, Romance, Drama
@@ -23,5 +23,11 @@ tags: cooking competition, chefs, survival show
 Korean chefs from around the world gather for "The Table: K-Chef 2026", a fictional contest to crown the best Korean chef. The drama is built like a competition show, so viewers follow the cooking rounds as well as the personal stories and relationships behind the chefs. Ahn Hyo-seop plays the world-renowned chef Kang Han (Chris K).
 
 ## My notes
-- Currently watching. It premiered on 24 October 2026 and airs on Saturdays and Sundays.
+- Finished (exact finish date to be confirmed). It premiered on 24 October 2026 and aired on Saturdays and Sundays.
 - Streams on Prime Video alongside the JTBC broadcast.
+
+## Миний сэтгэгдэл
+Гоё, хөөрхөн драма байсан. Гэхдээ дахиж үзэхгүй гэдэг ангилалд орно магадгүй. Миний үнэлгээ: 6.5/10.
+
+## My review (English)
+It was a nice, cute drama. But it probably falls into the "would not watch again" category. My rating: 6.5/10.

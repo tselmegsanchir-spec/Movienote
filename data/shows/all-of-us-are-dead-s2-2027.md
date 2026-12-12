@@ -10,18 +10,19 @@ premiere: 2027 (date to be announced)
 rating:
 motif: flame
 genres: Zombie, Thriller
-cast:
-director: Unconfirmed
-needs_check: cast, director, episodes, premiere
+cast: Yoon Chan-young, Park Ji-hu, Cho Yi-hyun, Lomon
+director: Lee JQ, Kim Nam-su
+needs_check: episodes, premiere
 tags: hype, sequel, zombie outbreak
 related: All of Us Are Dead (Season 1, Netflix, 2022)
+episodes: 8
 ---
 
 ## Synopsis
-The second season of Netflix's zombie thriller. A Netflix preview describes it as a new outbreak in Seoul. Cast and episode count are not confirmed in the sources I found.
+The second season of Netflix's zombie thriller. Nam On-jo is now studying at university in Seoul, still haunted by what she lost, when a new wave of infection hits the city.
 
 ## My notes
-- On my radar. Netflix lists it among its most anticipated 2027 Korean series.
+- On my radar. Filming has finished and it is in post-production. It is expected in early 2027 (the report points to January or February), but Netflix has not confirmed a date.
 
 ## Source notes
-- One source lists it for 2027 (What's on Netflix), while another speculated a release in late 2026 (TV Insider), so the premiere date is unconfirmed.
+- Plot from Netflix Tudum, directors from Netflix, cast from earlier announcements; the 8-episode count and early 2027 timing come from a news report (The Week) and are not yet confirmed.
