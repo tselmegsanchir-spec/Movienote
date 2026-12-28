@@ -5,8 +5,9 @@ year: 2026
 country: South Korea
 network: MBC
 platform: Unconfirmed
-status: upcoming
+status: watching
 premiere: 2026-12-25
+started: 2026-12-25
 rating:
 motif: stars
 genres: Romance, Sports, Drama
@@ -22,7 +23,7 @@ episodes: 10
 A baseball player whose career stopped after one setback meets a former lawyer turned sports agent, and she helps him find his way back to the field. It is a "healing" first-love romance set between the pitch and the dugout.
 
 ## My notes
-- On my radar. It premieres on MBC on Friday 25 December 2026 at 9:50 pm KST, a Christmas present for viewers, and airs on Fridays and Saturdays, 10 episodes.
+- Currently watching, since it started airing. It premiered on MBC on Friday 25 December 2026 at 9:50 pm KST, and airs on Fridays and Saturdays, 10 episodes.
 
 ## Source notes
 - Premiere date from MBC's announcement as reported by Soompi and Sports Khan. An earlier roundup said 11 December and TheTVDB listed 20 November; both were wrong. Some English media call the drama "On Your Ground". Streaming platform is not confirmed.

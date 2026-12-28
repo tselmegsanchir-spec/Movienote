@@ -40,3 +40,4 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 - 2026-12-12: Good Partner 2 note added (impression so far, partner replacement).
 - 2026-12-12: Added owner-supplied cover for Good Partner 2.
 - 2026-12-28: Added Sentencing, Merry Berry Love, The Story Untold and House (watching) with owner-supplied covers; new type "TV series" for Western series.
+- 2026-12-28: Your Ground now watching since premiere 2026-12-25.
