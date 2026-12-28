@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "shows"
 OUT_SHOWS = ROOT / "shows"
 
-TYPES = ["K-drama", "C-drama", "J-drama", "Movie"]
+TYPES = ["K-drama", "C-drama", "J-drama", "TV series", "Movie"]
 STATUSES = ["watching", "finished", "planned", "upcoming", "dropped"]
 STATUS_LABEL = {
     "watching": "Watching",
@@ -216,7 +216,7 @@ MOTIF_SVG = {
 def cover_svg(e):
     """Original generated illustration. Never a copy of an official poster."""
     seed = sum(ord(c) * (i + 1) for i, c in enumerate(e["slug"]))
-    base = {"K-drama": 14, "C-drama": 150, "J-drama": 222, "Movie": 42}[e["type"]]
+    base = {"K-drama": 14, "C-drama": 150, "J-drama": 222, "TV series": 200, "Movie": 42}[e["type"]]
     hue = (base + seed % 36 - 18) % 360
     hue2 = (hue + 38) % 360
     gid = "g" + re.sub(r"[^a-z0-9]", "", e["slug"])

@@ -4,7 +4,7 @@ Read this file first. It explains what this project is, how it is organised, and
 
 ## 1. Purpose
 
-A personal website where the owner records K-dramas, C-dramas, J-dramas and movies: what they are watching, what they finished, what they dropped, and which hyped titles are coming soon. Each title has its own page with facts, a short synopsis, the owner's dates and rating, and (for finished titles) the owner's review in Mongolian. The home page lets visitors search, filter and sort the titles, grouped by status.
+A personal website where the owner records K-dramas, C-dramas, J-dramas, other TV series and movies: what they are watching, what they finished, what they dropped, and which hyped titles are coming soon. Each title has its own page with facts, a short synopsis, the owner's dates and rating, and (for finished titles) the owner's review in Mongolian. The home page lets visitors search, filter and sort the titles, grouped by status.
 
 The project grows one title at a time and the owner will keep adding titles for a long time. Every rule below exists to make "add a new title" fast, consistent and honest.
 
@@ -87,7 +87,7 @@ One `key: value` per line between `---` lines, no quotes. Lists are comma-separa
 |---|---|---|
 | `title` | yes | Official English title |
 | `original_title` | no | Native-script title, optional English gloss in parentheses |
-| `type` | yes | `K-drama`, `C-drama`, `J-drama` or `Movie` |
+| `type` | yes | `K-drama`, `C-drama`, `J-drama`, `TV series` (Western or other non-Asian series) or `Movie` |
 | `year` | yes | Four-digit first release year |
 | `country`, `network`, `platform` | no | Plain text. `platform` is where the owner watches or will watch it |
 | `episodes` | no | Number. Empty for a movie or when unknown |
