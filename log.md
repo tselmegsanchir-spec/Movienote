@@ -42,3 +42,4 @@ Append one line per change, newest at the bottom. Format: `YYYY-MM-DD | action |
 - 2026-12-28: Added Sentencing, Merry Berry Love, The Story Untold and House (watching) with owner-supplied covers; new type "TV series" for Western series.
 - 2026-12-28: Your Ground now watching since premiere 2026-12-25.
 - 2026-12-28: Coming soon refreshed. Fixed Long Vacation (cast was mixed up with Fall in! Love), Solo Leveling (premiere unannounced, maybe 2028), Portraits of Delusion (9 episodes in 3 batches). Added My Ghostly Running Mate (2027-01-16), Synaptic Romance (2027-01-25), Fall in! Love.
+- 2026-12-28: Added One of a Kind Romance (watching, cover from owner). Started date still unknown.
